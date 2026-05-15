@@ -1,0 +1,15 @@
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-04-02 01:15 +0530
+Nmap scan report for 10.0.3.15
+Host is up.
+All 1000 scanned ports on 10.0.3.15 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Nmap done: 1 IP address (1 host up) scanned in 103.98 seconds
+
+-------------------------------------------------------------------
+VALIDATION SUMMARY:
+Scan executed with `-T4 -Pn` flags against the WAN interface (10.0.3.15). 
+The OPNsense default-deny WAN ruleset successfully dropped all 
+inbound probes. Zero internal services are exposed to external 
+reconnaissance. 
+-------------------------------------------------------------------
